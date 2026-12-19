@@ -51,7 +51,7 @@ sub EVENT_ITEM {
 sub EVENT_TIMER {
    if($timer == 86)
    {
-      quest::depopall(2700052);
+      quest::depopall(4197);
    }
 }
 # end -- quests/qeytoqrg/Axe_Broadsmith.pl 

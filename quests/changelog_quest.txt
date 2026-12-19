@@ -1,5 +1,8 @@
 AX Classic Quests Changelog (Started April 15, 2009)
 |-----------------------------------------------------|
+==12/19/2026==
+Congdar: depop timer for Axe_Broadsmith.pl
+
 ==7/016/2026==
 Congdar: fix Ssraeshzian Blood Golem not spawning after failed Emperor attempt
 
