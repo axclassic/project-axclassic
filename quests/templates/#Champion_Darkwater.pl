@@ -67,8 +67,8 @@ sub EVENT_SAY {
     #Ladder date and char settings
     #RATHEUSA
     $ActiveServer = 1;
-    my $minCharID  = 9143; # Dont forget lines @ 255 260 for EVENT_ITEM
-    my $maxCharID  = 9142; # one less
+    my $minCharID  = 9195; # Dont forget lines @ 255 260 for EVENT_ITEM
+    my $maxCharID  = 9194; # one less
     
     if($ActiveServer == 2) {
         #RATHEUK
@@ -81,8 +81,8 @@ sub EVENT_SAY {
         $maxCharID  = 20000;
     }
 
-    my $activeYear = 2026; #2021 2022 2023
-    my $activeMonth = "July"; #July January October
+    my $activeYear = 2027; #2021 2022 2023
+    my $activeMonth = "January"; #July January October
 
     if(($text=~/server/i) && ($ActiveServer == 1)) {
         $client->Message(14, "Champion Darkwater says, 'This is Rathe USA Server'");
@@ -363,14 +363,14 @@ sub EVENT_ITEM {
         }
     if($ActiveServer == 1) {
         #RATHEUSA
-        $minCharID = 9143; # 8360
+        $minCharID = 9195; # 8360
     }
     elsif($ActiveServer == 2) {
         #RATHEUK
         $minCharID = 1;
     }
-    my $activeMonth = "July"; #January/July
-    my $activeYear = 2026;
+    my $activeMonth = "January"; #January/July
+    my $activeYear = 2027;
     # if($charid < $minCharID) { // special oct 1st edit @ line 313 here as well!
     if(($charid < $minCharID) && ($FoundPlayer != 1)) {
         #this charid and the one above should be the same.
